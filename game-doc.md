@@ -76,7 +76,7 @@ Got the story-in-a-sentence.
     - Place
     - Props
 
-### Day 002 | 10/24/2024 - Thursday
+### Day 002 | 10/24/2024 - Thursdayz
 
 #### Book in a Month
 

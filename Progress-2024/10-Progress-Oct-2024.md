@@ -575,7 +575,7 @@ Friday I will finish the html portion of the material by watching a video or two
 
 <div id="end-of-doc"></div>
 
-```
+```js
 
 const readline = require('readline');
 

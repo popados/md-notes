@@ -187,6 +187,8 @@ Today is a day. There is not much to do but clean and play wow.
 
 ***
 
+Aim for the marathon. Sprint for the journey.
+
 ## End of Document
 
 ***
