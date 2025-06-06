@@ -20,11 +20,15 @@
 
 ***
 
-### Day 003 | 3/13/2025 - Thursday
+### Day 004 | 3/13/2025 - Thursday
 
 what do. things are tough.
 
-7 questions and 6 weeks from 3/14/25
+5 questions and 6 weeks from 3/14/25
+
+all mirai net
+
+inet profile and case load for me
 
 lets code
 

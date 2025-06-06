@@ -162,6 +162,7 @@ Got the story-in-a-sentence.
   - Create story idea map.
 
   - **Main Story Idea :**
+  
     - Progress Day is like it is in League. OR IT IS PILTOVER DAY OF PROGRESS. Something something Zaun. Victor. Watch season 2 probably.
     - The world leaders convene to discuss new threats. A hack is exposed. There is violence in multiple capital cities.
     - Each Country is organized by a Syndacite that oversees the production of "Earth" commodities. These commodities are shipped all over the galaxy.
@@ -172,6 +173,7 @@ Got the story-in-a-sentence.
     - More sci-fi?
     - Fantasy? NOT THIS
     - Isekai-ish OR THIS MAYBE?
+
   - **Hook/Catalyst/Inciting Incident :**
     - Creation of the overlords
     - Zombies?
@@ -183,6 +185,7 @@ Got the story-in-a-sentence.
     - Mechs running around
     - Post-Apoc crime is rampant
     - Leaders meet in secret to pledge fealty to the Syndicate
+
   - **Act I Turning Point :**
     - World turns as the leaders change their positions to help those behind the scenes to seize more control of resources and production.
     - LeLouch reveals the nature of his ability to the class. Everyone is shocked. Two are unshaken. The ability in question gives LeLouch the power to understand what motivates peoples.
@@ -196,14 +199,15 @@ Got the story-in-a-sentence.
       - Could be the same mayor from 300 years ago.
         - They don't know who is in charge
         - Just work and work ZUG ZUG
+
   - **The Stakes :**
     - The World
     - Major country lines
     - Economic infrastructure
     - People's wealth and upward mobility
     - What is worth?
-  - **Characters :**
 
+  - **Characters :**
     - Major
     - Protag?
     - Rival?

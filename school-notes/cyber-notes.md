@@ -2,7 +2,7 @@
 <!-- markdownlint-disable MD041 -->
 <div id="top-of-doc"></div>
 
-# cyber-notes %Y |
+# Security Notes - Canvas Course | [Cyber4RAM Badge](https://canvas.instructure.com/courses/4443051) | 7/28/2024 |
 
 [My Github](https://github.com/popados) | [Jump to End](#end-of-doc)
 
@@ -27,6 +27,10 @@ To protect and maintain the existance of:
 
 #### **Risk Analysis**
 
+<details>
+
+<summary><strong>HIGH RISK NOTES:</strong></summary>
+
 - High Risk
   - Catastrophic possibilities.
   - Negligence
@@ -36,29 +40,20 @@ To protect and maintain the existance of:
   - Risk exists
   - Steps in place to minimize risk
 - Acceptable Risk
-
   - Lots of control implemented to prevent risk
   - Due diligence
-
     - Cannot fully eliminate risk - Can minimize further
       **Risk Management**
-
-  -
-
   - Assets
-
     - Intanglible
     - Tanglible
-
   - Threats
-
     - Intentional
       - Phishing etc
     - Unintentional
       - Accidental hacking/keylogger/malfunction
     - Unexpected Event
       - Natural disasters
-
   - Threat Agent
     - group or individual that exploit a system
       - vulnerabilities
@@ -69,58 +64,67 @@ To protect and maintain the existance of:
     - Cause harm
   - Risk
     - probability of loss due to a threat
-  - Countermeasure
-    - Action
-    - device
-    - procedure
-    - technique
-    - reduces threat
-  - Security Control
-    - technical
-    - physical
-    - administrative policies
-    - implement functions
-      - avoid
-      - offset
-      - detect
-      - minimize
-    - preventative
-    - detective
-    - deterrent
-    - compensating
-    - recovery
-    - corrective
-  - Impact
-    - The direct exposure to a vulnerability
-    - damages
-  - Exposure
-    - The percentage of damage to the assets
-  - Risk Assessment
 
-    - ID of vulnerabilities and threats and assessing possible impacts
+</details>
 
-  - Identify Threats
-    - Adware/Spyware
-    - Service Disruption
-    - Equipment Failure
-    - Ransomware
-    - Unauthorized Access
-    - Malware
-    - rogue security software
-    - DDoS
-    - Man in the Middle
-    - Logic Bomb
-    - Virus
-    - RootKit
-    - Password Cracking
-    - Identity Theft
-    - Worms
+<details>
+<summary><strong>COUNTERMEASURE NOTES:</strong></summary>
 
-  **ITAM** and **ITSM**
+- Countermeasure
+  - Action
+  - device
+  - procedure
+  - technique
+  - reduces threat
+- Security Control
+  - technical
+  - physical
+  - administrative policies
+  - implement functions
+    - avoid
+    - offset
+    - detect
+    - minimize
+  - preventative
+  - detective
+  - deterrent
+  - compensating
+  - recovery
+  - corrective
+- Impact
+  - The direct exposure to a vulnerability
+  - damages
+- Exposure
+  - The percentage of damage to the assets
+- Risk Assessment
+  - ID of vulnerabilities and threats and assessing possible impacts
+- Identify Threats
+  - Adware/Spyware
+  - Service Disruption
+  - Equipment Failure
+  - Ransomware
+  - Unauthorized Access
+  - Malware
+  - rogue security software
+  - DDoS
+  - Man in the Middle
+  - Logic Bomb
+  - Virus
+  - RootKit
+  - Password Cracking
+  - Identity Theft
+  - Worms
 
-  ITAM - > IT Asset Management
+</details>
+<br>
 
-  ITSM - > IT Service Management
+**ITAM** and **ITSM**
+
+ITAM - > IT Asset Management
+
+ITSM - > IT Service Management
+
+***
 
 ### Day 002 | 7/29/2024 - Monday
 
@@ -133,16 +137,18 @@ To protect and maintain the existance of:
 - Understand the different types of software based computer viruses
 ```
 
-- What is a computer language?
-
-  - instructions for pc
-  - communicate
-  - multiple
-  - compilers
-  - machine or programming code
-
+<details>
+  
+<summary><strong>What is a computer language?</strong></summary>
+  
+- instructions for pc
+- communicate
+- multiple
+- compilers
+- machine or programming code
+  
 - Python
-
+  
   - OOP
   - good language to learn
   - 1000 built in modules or functions
@@ -157,11 +163,13 @@ To protect and maintain the existance of:
     - Python has hundreds of libraries and frameworks that are growing the use of Python for data science
   - _Blockchain development_
     - Python can be used to create a digital public ledger that records online transactions, keeping them secur
-
+  
 - Macros
   - mini programs
   - series of instructions as a single command
   - store programming instructions for smaller IoT and may not run full featured
+
+</details>
 
 #### **Malware**
 
@@ -228,6 +236,8 @@ _Types of Malware_
     - stage attack to accomplish goal and maintain ongoing presence
 - **Zero Day Attacks**
   - unknown flaw or software that leaves a syste vulnerable
+
+***
 
 ### Day 003 | 8/03/2024 - Saturday
 
@@ -328,7 +338,7 @@ _Types of Malware_
 - sub-system
 - system data.
 
----
+***
 
 ### Day 004 | 8/14/2024 - Wednesday
 
@@ -394,6 +404,8 @@ _Types of Malware_
 ![The Cube](./image.png)
 
 </details>
+
+***
 
 ### Day 004 | 9/9/2024 - Monday
 
