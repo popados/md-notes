@@ -32,7 +32,11 @@ Got the story-in-a-sentence.
       - Stealing stuff
       - Hacking things
       - Finding the "killer" [whodunnit]
-      -
+      - Space Academy/Barracks
+      - Military Blocs
+      - Coups
+      - Creation of leadership
+      - Role of villiany?
   - Map out central story idea
 
 ### Day 002 | 10/24/2024 - Thursday
