@@ -193,7 +193,7 @@ Got the story-in-a-sentence.
   - **Act I Turning Point :**
     - World turns as the leaders change their positions to help those behind the scenes to seize more control of resources and production.
     - LeLouch reveals the nature of his ability to the class. Everyone is shocked. Two are unshaken. The ability in question gives LeLouch the power to understand what motivates peoples.
-    - Ninja Assassin shows up with the heads of states to help rearrange the boundries of the world.
+    - Ninja Assassins show up with the heads of states to help rearrange the boundries of the world. Get the entendre. Heads. Of. State. Like a severed voodoo skull. Hahahjjaaja.
     - All leaders shocked and appalled
     - Don't know this is the path chosen for them
     - Each "head" of state was once a leader for the nation(??)

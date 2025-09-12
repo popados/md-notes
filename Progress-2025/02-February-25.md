@@ -2,7 +2,7 @@
 <!-- markdownlint-disable MD041 -->
 <div id="top-of-doc"></div>
 
-# Readme File | 02 - Journal/Log | February 2025 |
+# Readme File | 02 February - Journal/Log | February 2025 |
 
 [My Github](https://github.com/popados) | [Jump to End](#end-of-doc)
 
