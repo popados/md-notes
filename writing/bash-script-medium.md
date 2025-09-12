@@ -55,6 +55,8 @@ Discover the power of bash scripting for HTML/CSS/JAVASCRIPT in this Medium arti
     - Ensure your article has been "Published" on Medium.com.
     - Submit your work as a .txt or .rtf file containing the article's URL on medium.com using the provided submission form.
 
+[Bash Cheatsheet](https://ozwizard.medium.com/bash-cheat-sheet-d8435920c816)
+
 ---
 
 ### 001 | 10/5/2024 - Friday/Saturday
