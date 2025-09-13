@@ -75,9 +75,15 @@
 
 ### Table of Contents
 
-[Progress January](./Progress-2025/01-January-25.md)
-[Progress February](./Progress-2025/02-February-25.md)
-[Progress March](./Progress-2025/03-March-25.md)
+- [Progress January](./Progress-2025/01-January-25.md)
+- [Progress February](./Progress-2025/02-February-25.md)
+- [Progress March](./Progress-2025/03-March-25.md)
+- [Progress April](./Progress-2025/04-April-25.md)
+- [Progress May](./Progress-2025/05-May-2025.md)
+- [Progress June](./Progress-2025/06-June-25.md)
+- [Progress July](./Progress-2025/07-July-2025.md)
+- [Progress August](./Progress-2025/08-August-25.md)
+- [Progress September](./Progress-2025/09-September-2025.md)
 
 
 ## End of Document
