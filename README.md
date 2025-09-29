@@ -67,13 +67,22 @@
     5. Write notes
     6. Tutorial
     7. Article/VLog
-    8. Repeat---
+    8. Repeat
+    
+---
 
 ### DayNum | x/x/20xx - Today
 
 ---
 
 ### Table of Contents
+
+#### Progress 2024
+
+- [Prgress October](./Progress-2024/10-Progress-Oct-2024.md)
+- [Prgress November](./Progress-2024/11-Progress-Nov-2024.md)
+
+#### Progress 2025
 
 - [Progress January](./Progress-2025/01-January-25.md)
 - [Progress February](./Progress-2025/02-February-25.md)
