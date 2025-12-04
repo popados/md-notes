@@ -98,6 +98,17 @@ Reading articles on UI/UX to add to my knowledge bank. Checking all the Medium a
 
 ***
 
+### Day 006 | 11/08/2025 - Saturday
+
+[Figma Make](https://uxdesign.cc/figma-make-the-biggest-shift-in-ux-ui-since-sketch-5483e18f76d7)
+
+[Dashboards that don't suck][https://python.plainenglish.io/start-making-dashboards-that-dont-suck-87e7474d5572]
+
+
+
+
+***
+
 ## End of Document
 
 ***
