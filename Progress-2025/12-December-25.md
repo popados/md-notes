@@ -45,7 +45,7 @@ So I decided today that I would have a video log of what I am doing. With the fe
 
 Literal feelings are being recorded. A view of visual studio code and my obs studio will be viewed. Questions I have and other things such as that will be introduced in this video series.
 
-Maybe I should start with who, what, when, where, how, and why. Unfortunately I still don't know what why is. Maybe it's the girl. But thats for the cage questions. 
+Maybe I should start with who, what, when, where, how, and why. Unfortunately I still don't know what why is. Maybe it's the girl. But thats for the cage questions.
 
 I can switch when and where in the order of those words but that is not technically grammatically correct. However a single change of phrase(switching 2 and 3 to 3 and 2) will create a new connection in which you find backwards phrases all the time. Where the alphabet does not apply to the index of the words.
 
@@ -72,7 +72,39 @@ This game is fun but I miss just reading chat.
 
 ### Day 143 | 12/04/2025 - Thursday
 
-Writing LOOOOL. More of a journal/diary/venting thing. 
+Writing LOOOOL. More of a journal/diary/venting thing.
+
+
+***
+
+### Day 144 | 12/09/2025 - Tuesday
+
+We have started the human trafficker show. This is an uncertain time. We don't know what will happen. We know he goes to jail. That is comforting. This is just the beginning, I guess, to the rest of my life. I've only said that like a million times.
+
+10 billion percent sure. - Dr. Stone.
+
+What else am I doing currently. I don't want to do anything constructive. Work on cutouts of Pokemon cards. That was kinda fun.
+
+***
+
+### Day 145 | 12/13/2025 - Saturday
+
+What do I want to do. There are a few options.
+
+Todo? I dont know.
+
+- Play
+- Design
+- Draw
+- Write
+- Guitar
+
+***
+
+### Day 146 | 12/17/2025 - Wednesday
+
+Today I am going to clean up and start taking care of myself. Or at least as best as I can. What I need to figure out is what I want for my own hobbies outside of gaming.
+
 
 ***
 
