@@ -245,6 +245,26 @@ Got the story-in-a-sentence.
 
 ---
 
+### Day 005 | 03/15/2026 - Sunday
+
+Going to start writing again need to look at that book in a month guide again.
+
+Maybe try a new story that isn't Code Geuss. LeLouch is not going to take over the world.
+
+- Story Idea Template
+  - Main Story Idea
+  - Hook/Catalyst/Inciting Incident
+  - Act I Turning Point
+  - The Stakes
+  - Characters :
+    - Major
+    - Minor
+  - Settings :
+    - Place
+    - Props
+
+---
+
 ## End of Document
 
 ---
