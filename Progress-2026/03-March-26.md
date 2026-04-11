@@ -11,7 +11,7 @@
 
 ***
 
-## Specifications 
+## Specifications
 
 ***
 
@@ -143,11 +143,23 @@ The League one I used AI to create is in a good place. Next few steps include a 
 
 ***
 
-***
-
 ### Day 178 | 03/27/2026 - Friday
 
 Today stuff gets done. Build a new website. Start finding projects. Create new end-to-end web apps.
+
+
+***
+
+### Day 179 | 03/28/2026 - Saturday
+
+Let's make a program?
+- Recipe Catalog
+- Journal sentiment analyzer
+- Daily study board
+- Timer
+- 
+
+***
 
 ## End of Document
 
