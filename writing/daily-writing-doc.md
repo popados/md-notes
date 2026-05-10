@@ -251,17 +251,26 @@ Going to start writing again need to look at that book in a month guide again.
 
 Maybe try a new story that isn't Code Geuss. LeLouch is not going to take over the world.
 
+New idea:
 - Story Idea Template
   - Main Story Idea
+    - Lab testing high frequency(hertz/khertz) tools
   - Hook/Catalyst/Inciting Incident
+    - Kid talking to ai version of celeb that is actually real celeb
   - Act I Turning Point
+    - Learning the kid does not have full consciousness all the time.
   - The Stakes
+    - Learning how to maneuver the world of ai/interet without full faculties
   - Characters :
     - Major
+      - kid, celeb, internet people
     - Minor
+      - Lab scientists, roommates/parents
   - Settings :
     - Place
+      - The room of a "shut-in" that lives on their computer that is prone to seeing and hearing slight changes and hallucinations.
     - Props
+      - Computer, stero, speakers, monitor, webcam, hackey sack/guitar/drum sticks/baseball bat/football/basketball, sketch book. Some real life hobby.
 
 ---
 

@@ -102,8 +102,46 @@ Reading articles on UI/UX to add to my knowledge bank. Checking all the Medium a
 
 [Figma Make](https://uxdesign.cc/figma-make-the-biggest-shift-in-ux-ui-since-sketch-5483e18f76d7)
 
-[Dashboards that don't suck][https://python.plainenglish.io/start-making-dashboards-that-dont-suck-87e7474d5572]
+[Dashboards that don't suck](https://python.plainenglish.io/start-making-dashboards-that-dont-suck-87e7474d5572)
 
+***
+
+### Day 007 | 04/11/2026 - Saturday
+
+Starting this up again. Adding more articles. I can start writing notes.
+
+[200 Coding Ideas](https://ndz.ng/d/208-200-coding-project-ideas)
+[150 project ideas](https://medium.com/@peymaan.abedinpour/150-brilliant-programming-ideas-projects-to-spark-your-coding-journey-cbc1c106819d)
+[Heatmap Information](https://www.atlassian.com/data/charts/heatmap-complete-guide)
+[Stop making color palattes - Medium](https://amymrogers.medium.com/stop-making-colour-palettes-644bbd3256c3)
+[Vine Coding is Dead - Medium](https://ai.plainenglish.io/vibe-coding-is-dead-heres-what-replaced-it-aa7d2889b05a)
+[25 self hosted github projects](https://blog.stackademic.com/25-trending-self-hosted-projects-on-github-4a99e61c42e5)
+[11 things frontend should learn](https://blog.stackademic.com/11-things-every-frontend-developer-should-learn-9e6ec55432d2)
+[7 design rules of ui/ux](https://blog.stackademic.com/design-rules-to-learn-ui-ux-8be82e04a835)
+
+***
+
+### Day 008 | 04/13/2026 - Monday
+
+[4 design styles for ai generated content](https://medium.com/design-bootcamp/design-styles-with-design-rules-that-make-ai-generated-ui-50-percent-better-f30fe3757517)
+[How UI/UX recruiters look at portfolios](https://medium.com/@thetarotwhisperer788/how-recruiters-actually-review-ui-ux-portfolios-1c2a8561b30f)
+[10 ui/ux upgrades to design](https://medium.com/@vioscott/10-ui-ux-cheat-codes-that-instantly-upgrade-your-designs-f68dc5cb8520)\
+[10 basics senior engineers know](https://medium.com/javarevisited/10-basics-everyone-should-know-in-software-engineering-even-seniors-cc754681759a0)
+[Heatmap Notes](https://www.atlassian.com/data/charts/heatmap-complete-guide)
+[Beginner mistakes for ui/ux](https://medium.com/design-bootcamp/7-ui-ux-mistakes-that-scream-youre-a-beginner-and-exactly-how-to-fix-each-one-6e407242a3e7)
+[10 truths about ui/ux](https://medium.muz.li/ive-been-a-ui-ux-designer-for-3-years-here-are-10-brutal-truths-nobody-talks-about-3e5b5a18e66d)
+[nes-style-css](https://nostalgic-css.github.io/NES.css/)
+[ps1-style-css](https://micah5.github.io/PSone.css/)
+
+***
+
+### Day 9 | 04/26/2026 - Sunday
+
+[UX workflow with ai](https://medium.muz.li/i-used-ai-for-my-entire-ux-workflow-for-7-days-and-it-changed-everything-30a37d72075b)
+[dev roadmap](https://brianjenney.medium.com/your-learning-roadmap-to-become-a-software-developer-2e15e1ce1e22)
+[ai tools for designers](https://blogs.arpitchandak.com/10-ai-tools-actually-worth-trying-for-designers-in-2026-c5687eb71269)
+[bag of words sentiment analysis](https://machinelearningmastery.com/deep-learning-bag-of-words-model-sentiment-analysis/)
+[photos](https://same.energy/)
 
 
 
