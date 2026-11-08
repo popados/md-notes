@@ -168,7 +168,7 @@ Each NPC has intelligence and psych weights that are manipulated by the scenario
     7. Article/VLog
     8. Repeat
 
-  ***
+***
 
 ## End of Document
 

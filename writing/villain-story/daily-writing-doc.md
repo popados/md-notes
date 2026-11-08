@@ -1,4 +1,7 @@
+<!-- markdownlint-disable MD031 -->
+<!-- markdownlint-disable MD032 -->
 <!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD036 -->
 <!-- markdownlint-disable MD041 -->
 <div id="top-of-doc"></div>
 
@@ -49,7 +52,7 @@ Third day working on this story. Need to do the scene cards for day 2. Want to g
 
 ### Scene Cards
 
-![Scene Card](./img/30-day-book/story-scene-card.png)
+![Scene Card](../img/30-day-book/story-scene-card.png)
 
 - **Scene 1:**
   - Characters:
@@ -161,7 +164,7 @@ Got the story-in-a-sentence.
 <!-- Day of progress encounters a gruesome end. When the Commanders learn the truth behind the invasion, the world stage turns. -->
 
 - **Main Story Outline:**
-  ![Story Idea Map](./img/30-day-book/story-idea-map.png)
+  ![Story Idea Map](../img/30-day-book/story-idea-map.png)
 
   - Create story idea map.
 
@@ -271,6 +274,101 @@ New idea:
       - The room of a "shut-in" that lives on their computer that is prone to seeing and hearing slight changes and hallucinations.
     - Props
       - Computer, stero, speakers, monitor, webcam, hackey sack/guitar/drum sticks/baseball bat/football/basketball, sketch book. Some real life hobby.
+
+---
+
+### Day 006 | 5/10/2026 - Sunday
+
+![Daily Goals](../img/30-day-book/daily-goal.png)
+
+
+How do I want to write a story right now?
+
+I have ideas for a Code Geass-esque story. With the main character shows as the villain the world needs. Each nation has command centers around the world that fall to a coup designed by the villain.
+
+---
+
+### Day 007 | 5/12/2026 - Tuesday
+
+```markdown
+Prompt:
+
+- Main idea
+  - With the main character showing as the villain the world needs. Each nation has command centers around the world that fall to a coup designed by the villain.
+- Setting
+  - Post-futuristic world with leaps in technology that include teleportation, energy weapons, and mechanical suits.
+  - The operations room inside a command center building equipped with monitors to display camera feeds, meter readings, and weapons systems.
+  - Ships that maneuver through the sky the size of an aircraft carrier. Every post is fitted with accessories determining the function of the crew that operated that space.
+- Characters
+  - Villain
+    - Takes over world
+    - Hero/Despised
+    - Ran a coup that toppled the major nations of the world.
+    - As supreme overlord he is tasked with ensuring the lasting unity of the Earth Forces.
+  - Captains
+    - Each ship has a captain that keeps time for the ship. Especially when surveillance becomes part of the mission.
+  - Crew
+    - Operates station posts.
+    - Each post has a crew of 3 to 10 people.
+    - Posts
+      - Guards
+      - Surveillance rooms
+      - Shuttle pilots
+      - Sonar operators
+  - Nation leader
+    - In surveillance room
+    - giving orders for the next mission
+    - Assassinated during the mission through various means depending on the nation that was attacked.
+- Hook
+  - Villain ensures lasting unity.
+  - Only through hatred of the villain do the other leaders see peace.
+  - Coup is a simultaneous assassination of leaders in their surveillance rooms.
+  - Each assassination is different: poisoned, executed, or otherwise killed while giving orders in a room.
+- Turning point
+  - When the last nations leader is killed and the villain is notified of the completed missions.
+- Mood
+  - Action
+- Tone
+  - Grit
+```
+
+
+create a story that shows a character sacrificing their own morality to ensure lasting unity across a globe torn apart over fights for natural resources
+
+---
+
+### Day 010 | 5/12/2026 - Tuesday continued
+
+Story Device
+- Story
+  - Necessary Villain
+  - Required to unify Earth
+  - Developed new corps
+  - Set the effects of the "flatline" event which leaves nations scrambling to survive
+- Setting
+  - Post-futuristic world
+  - Nations own supply routes for natural resources
+  - Hoarding is commonplace
+  - Swatches of people are displaced or killed as a result of "progress" or "survival"
+- Characters
+  - Villain
+  - National leaders
+  - Earth Corps fleet
+  - Citizens
+- Hook
+  - No longer about governance and the nations develop hoarding as a solution to the growing cost of supply and demand.
+- Turning point
+  - "clean slate" program, "endless globe" initiative, "precision strike" night.
+  - All known heads of state are assassinated in a single day/night/hour.
+  - Earth Corps take control of existing supply lines
+- Conclusion
+  - Wars ends
+  - people live with a higher standard of living
+  - cost of survival is down
+ 
+Create concepts for surveillance rooms, assassinations, seizing control.
+
+Develop villain and elaborate over the history of how this character moves from normal citizen/military personnel to a global figure to trade "hatred" for unity.
 
 ---
 

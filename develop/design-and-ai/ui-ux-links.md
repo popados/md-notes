@@ -3,7 +3,7 @@
 <!-- markdownlint-disable MD041 -->
 <div id="top-of-doc"></div>
 
-# Readme File | ui-ux | September-01-2025 |
+# UI/UX Design Sites | ui-ux | September-01-2025 |
 
 [Github](https://github.com/popados) | [Jump to End](#end-of-doc)
 
@@ -142,8 +142,6 @@ Starting this up again. Adding more articles. I can start writing notes.
 [ai tools for designers](https://blogs.arpitchandak.com/10-ai-tools-actually-worth-trying-for-designers-in-2026-c5687eb71269)
 [bag of words sentiment analysis](https://machinelearningmastery.com/deep-learning-bag-of-words-model-sentiment-analysis/)
 [photos](https://same.energy/)
-
-
 
 ***
 
