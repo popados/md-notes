@@ -112,7 +112,7 @@
 
    - And the interesting part is that this work turns out to be useful far beyond AI tooling. It is simply good design documentation. The model benefits from it, but so does every designer or developer who touches the product after you.
 
-#### 
+#### 7 Tips for consistent AI-generated UI
 
 ## End of Document
 

@@ -234,11 +234,36 @@ Most portfolios fail because they focus on "what we built" instead of "why we bu
     - If you build one, remember: hiring managers want to see how you think, not just what you made. Process over output. Results over activities. Depth over breadth.
 
     - And if you don't have time to make it good? Skip it. Your energy is better spent on networking, preparing for interviews, or working on projects that could become portfolio pieces later.
-    - 
+
 ***
 
 ### Day 002 | 11/7/2026 - Saturday
 
+#### UI/UX to AI UX
+
+**What Exactly Is AI UX?**
+- It is about designing the interaction between humans and intelligent systems.
+  - Use an AI tool to generate ideas, write content, create images, or accelerate my workflow.
+- The system needs to interpret the intent, understand multiple requirements, search through information, make recommendations, explain those recommendations, and potentially adapt when the user changes their mind.
+  - Think about behavior, context, trust, uncertainty, feedback, and control.
+**Information Architecture**
+- AI may change how users navigate information, but designers still need to understand how information should be structured.
+**Interaction Design**
+- AI introduces new interactions, but the fundamentals of intuitive interaction remain.
+**User Flows**
+- Instead of designing only fixed flows, I now need to think about possible AI-driven paths and edge cases.
+- Usability Testing
+- AI experiences need testing just as much as traditional interfaces — perhaps even more.
+**Visual Design**
+- AI products still need clear hierarchy, accessibility, visual feedback, and strong interaction patterns.
+**Product Thinking**
+- This might become one of the most important skills.
+
+***
+
+### Day 003 | 11/8/2026 - Sunday
+
+#### UX for Dashboards
 
 
 ***

@@ -23,7 +23,6 @@ Going to learn UI/UX and write some notes here. This is going to be a test of my
 
 Articles:
 
-
 [9 tools used by architects](https://icepanel.medium.com/9-tools-software-architects-use-every-day-b76b3ed29c49)
 
 [10 terminal tricks](https://levelup.gitconnected.com/10-terminal-tricks-most-developers-dont-know-but-should-c62520940eab)

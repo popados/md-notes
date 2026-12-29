@@ -121,17 +121,17 @@ Added my model view controller file structure with basic components added.
 Today I'm going to code and play games? I got my end to end app more or less done. I need to refactor to put functions into seperate files.
 
 TODO:
-- Clean 
+- Clean
 - League [x]
-- WoW 
-- Read 
-- Draw 
+- WoW
+- Read
+- Draw
 - Code [x]
 - Litter [x]
-- Shower 
+- Shower
 - Teeth [x]
-- Vacuum 
-- Clothes/Laundry 
+- Vacuum
+- Clothes/Laundry
 
 ***
 
