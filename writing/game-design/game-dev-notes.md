@@ -168,7 +168,56 @@ Each NPC has intelligence and psych weights that are manipulated by the scenario
     7. Article/VLog
     8. Repeat
 
-***
+#### **Game Design And Name and Other Lists**
+
+- **Design**
+  - Engine
+  - Story
+  - Style
+  - Mechanics
+  - Setting
+  - Controls
+  - Genre
+- **Engine**
+  - Unity
+  - Unreal
+  - Godot
+  - Gamemaker
+  - JS Canvas
+  - Other JS Libraries
+- **Genre**
+  - Shooter
+  - Builder
+  - Objective
+  - Action
+  - Mechanical
+  - Mindless
+**Controls**
+
+---
+
+#### **Game Ideas**
+
+- Write out the ideas in a new md file(?)
+  - NErH just write it in this document for now.
+
+Let's build a pro and con list.
+
+#### **Questions to ask**
+
+- Where did I start?
+- Which engine? Unity. For sure.
+- What have I done? Not much lool.
+- Why do I want to do this?
+- Talk about goals.
+- Add new goals and mini rewards.
+- How to "gamify" game design? LOL.
+
+---
+
+### DayNum | x/x/20xx - Today
+
+---
 
 ## End of Document
 

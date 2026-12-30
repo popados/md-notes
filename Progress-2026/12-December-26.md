@@ -24,7 +24,9 @@ Working on my websites. I have 4 that I want to upkeep these and keep working to
 
 Linking GitHub Repositories to the list.
 
-#### Website To Do List
+#### Website To Do List:
+
+##### [Questions - Realign Well](#realign-well)
 
 - **[Realign Well](https://realignwell.com)**
   - [GitHub](https://github.com/popados/react-mental-wellness-reflect-realign)
@@ -34,13 +36,13 @@ Linking GitHub Repositories to the list.
     - Habits
     - Insights
 
-[Questions - Realign Well - In Document](#realign-well)
+##### [Questions - Popados Portfolio](#popados-portfolio)
 
 - **[Popados Portfolio](https://popados.org)**
   - [GitHub](https://github.com/popados/portfolio-popados)
     - Help Menu
 
-[Questions - Popados Portfoilio - In Document](#popados-portfolio)
+##### [Questions - The Cat Window](#the-cat-window)
 
 - [The Cat Window](https://thecatwindow.com)
   - [GitHub](https://github.com/popados/cat-window)
@@ -50,13 +52,13 @@ Linking GitHub Repositories to the list.
       - Stories
       - Facts
 
-[Questions - The Cat Window - In Document](#the-cat-window)
+[Questions - Office Loadouts - In Document](#office-loadouts)
 
 - [Office Study Loadouts](https://officeloadouts.com)
   - [GitHub](https://github.com/popados/react-study-planner)
     - Study Planning
 
-[Questions - Office Loadouts - In Document](#office-loadouts)
+##### [Questions - Rito Heatmap](#rito-heatmap)
 
 - [Rito Heatmap and Match History](https://ritoheatmap.info)
   - [GitHub](https://github.com/popados/league-vibe)
@@ -64,7 +66,14 @@ Linking GitHub Repositories to the list.
     - Heatmap for Deaths
     - Champion Pick Rate
 
-[Questions - Rito Heatmap - In Document](#rito-heatmap)
+##### [Questions - Tuck the Snail](#tuck-snail)
+
+- [Tuck the Snail and Games](https://tuckthesnail.com)
+  - [GitHub](https://github.com/popados/react-tuck-snail)
+    - Games
+    - Emotion Tracker
+    - Habit Tracker
+    - Calendar
 
 ***
 
@@ -90,6 +99,10 @@ Linking GitHub Repositories to the list.
 
 ![Rito Heatmap](../img/web-screens/screenshots-websites/rito-heatmap.png)
 
+- [Tuck the Snail](https://tuckthesnail.com)
+
+![Tuck and Games](../img/web-screens/screenshots-websites/tuck-snail.png)
+
 ***
 
 Each site is hosted on [Hostinger](https://hpanel.hostinger.com/). This allows me to deploy directly from GitHub.
@@ -98,7 +111,7 @@ They all have their own repo and I will link that next. Answer questions about e
 
 ***
 
-#### [Realign Well](#website-to-do-list)
+#### [Realign Well](#website-to-do-list) {#realign-well}
 
 **Needs:** app name and purpose, brand colors, target platforms (iOS, Android, web favicon)
 
@@ -120,7 +133,7 @@ They all have their own repo and I will link that next. Answer questions about e
 
 ***
 
-#### [Popados Portfolio](#website-to-do-list)
+#### [Popados Portfolio](#website-to-do-list) {#popados-portfolio}
 
 **Needs:** app name and purpose, brand colors, target platforms (iOS, Android, web favicon)
 
@@ -140,7 +153,7 @@ They all have their own repo and I will link that next. Answer questions about e
 
 ***
 
-#### [The Cat Window](#website-to-do-list)
+#### [The Cat Window](#website-to-do-list) {#the-cat-window}
 
 **Needs:** app name and purpose, brand colors, target platforms (iOS, Android, web favicon)
 
@@ -160,7 +173,7 @@ They all have their own repo and I will link that next. Answer questions about e
 
 ***
 
-#### [Office Loadouts](#website-to-do-list)
+#### [Office Loadouts](#website-to-do-list) {#office-loadouts}
 
 **Needs:** app name and purpose, brand colors, target platforms (iOS, Android, web favicon)
 
@@ -180,7 +193,27 @@ They all have their own repo and I will link that next. Answer questions about e
 
 ***
 
-#### [Rito Heatmap](#website-to-do-list)
+#### [Rito Heatmap](#website-to-do-list) {#rito-heatmap}
+
+**Needs:** app name and purpose, brand colors, target platforms (iOS, Android, web favicon)
+
+**Key:** recognizable at 16px and at 1024px, one simple idea, no small text
+
+**Improve:** a test grid of the icon next to real app icons, dark and tinted versions, and a matching favicon set
+
+**Company:** To be decided. Day 5 needs a fictional app whose purpose fits one simple idea.
+
+***
+
+**Screen:** To be designed, covering the needs above.
+
+**Look:** To be decided. The text contrast, spacing scale and touch-target rules from the self-review checklist still apply.
+
+**Voice:** To be decided.
+
+***
+
+#### [Tuck the Snail](#website-to-do-list) {#tuck-snail}
 
 **Needs:** app name and purpose, brand colors, target platforms (iOS, Android, web favicon)
 
